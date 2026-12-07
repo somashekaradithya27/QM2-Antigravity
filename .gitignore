@@ -1,0 +1,45 @@
+# Input datasets
+orders.csv
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Temporary & OS files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Credentials, environment variables, and Streamlit secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.toml
+.streamlit/secrets.toml
